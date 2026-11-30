@@ -63,7 +63,6 @@ function enqueue(str) {
     }
     previous.push(str);
     renderPrevious();
-    console.log(previous)
 }
 
 function renderPrevious() {
